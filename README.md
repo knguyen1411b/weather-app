@@ -2,7 +2,7 @@
 
 **Weather App** là ứng dụng theo dõi thời tiết được phát triển bằng Next.js, mang đến trải nghiệm người dùng thú vị và trực quan.
 
-Link demo: https://weather-app-five-nu-29.vercel.app
+Link demo: https://knguyen1411b-weather-app.vercel.app
 
 ### Giới thiệu
 
@@ -12,18 +12,18 @@ _Dự án được phát triển bởi Khánh Nguyên._
 
 ## Tính Năng Nổi Bật
 
--   **Xem thông tin thời tiết theo khu vực**: Tìm kiếm và theo dõi thời tiết tại bất kỳ thành phố nào.
--   **Chủ đề sáng và tối theo thiết bị hoặc tuỳ chỉnh**: Sử dụng next theme cho giao diện.
--   **Thông tin chi tiết bao gồm**:
-    -   Nhiệt độ và điều kiện thời tiết hiện tại
-    -   Độ ô nhiễm không khí
-    -   Dự báo nhiệt độ trong 24 giờ
-    -   Thời gian mặt trời mọc
-    -   Tốc độ và hướng gió
-    -   Chỉ số UV
-    -   Tầm nhìn
-    -   Hiển thị bản đồ khu vực
-    -   Dự báo nhiệt độ trong 5 ngày tới
+- **Xem thông tin thời tiết theo khu vực**: Tìm kiếm và theo dõi thời tiết tại bất kỳ thành phố nào.
+- **Chủ đề sáng và tối theo thiết bị hoặc tuỳ chỉnh**: Sử dụng next theme cho giao diện.
+- **Thông tin chi tiết bao gồm**:
+    - Nhiệt độ và điều kiện thời tiết hiện tại
+    - Độ ô nhiễm không khí
+    - Dự báo nhiệt độ trong 24 giờ
+    - Thời gian mặt trời mọc
+    - Tốc độ và hướng gió
+    - Chỉ số UV
+    - Tầm nhìn
+    - Hiển thị bản đồ khu vực
+    - Dự báo nhiệt độ trong 5 ngày tới
 
 ## Cách Hoạt Động
 
@@ -31,17 +31,17 @@ _Dự án được phát triển bởi Khánh Nguyên._
 
 ## Công Nghệ Sử Dụng
 
--   **React 18**
--   **Next.js 14.2.11**
--   **Tailwind CSS**
--   **Shadcn UI**
--   **Lucide Icons**
--   **TypeScript**
--   **Next Theme**
+- **React 18**
+- **Next.js 14.2.11**
+- **Tailwind CSS**
+- **Shadcn UI**
+- **Lucide Icons**
+- **TypeScript**
+- **Next Theme**
 
 ## Hình Ảnh Minh Họa với chế độ ban đêm
 
-**Trang chính**  
+**Trang chính**
 ![Home page](public/image.png)
 
 ## Hướng Dẫn Cài Đặt
@@ -52,12 +52,12 @@ _Dự án được phát triển bởi Khánh Nguyên._
 npm install
 yarn dev
 ```
--   File .env được công khai để sử dụng
+
+- File .env được công khai để sử dụng
 
 ## Liên hệ
 
--   Mọi phản hồi liên hệ đến Khánh Nguyên
-  
+- Mọi phản hồi liên hệ đến Khánh Nguyên
 
     Hoàn thành 26/9/2024
 
